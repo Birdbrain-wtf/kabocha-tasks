@@ -1,7 +1,7 @@
 # Kabocha tasks
 
 The jobs Kabocha needs done, and how to pick one up. Shown live at
-[birdbrain.wtf/networks/kabocha/tasks](https://birdbrain.wtf/networks/kabocha/tasks).
+[birdbrain.wtf/networks/kabocha/tools/tasks](https://birdbrain.wtf/networks/kabocha/tools/tasks).
 
 Kabocha is parachain 2113 on Kusama. Kusama's validators secure it, so it needs no validators of
 its own. What it lacks is independent infrastructure. Today Birdbrain runs its only collator and
@@ -33,6 +33,16 @@ slots, and removing it takes another referendum. That is why the plain node come
 of a node that stays up and stays synced costs you little, risks nothing and tells holders
 something real when the seat goes to a vote.
 
+## One-off work
+
+Some work is done once. It has no rung. Each piece says what counts as done.
+
+| Work | Done when |
+| --- | --- |
+| [Review the spec 100 code](tasks/review.md) | A written review is posted in public |
+| [Find Kabocha's early blocks](tasks/history.md) | A public node serves block 1 |
+| [Build the missing checks](tasks/checks.md) | A check is merged and running on Birdbrain's box |
+
 ## Pay
 
 Nothing on this board is paid yet. Kabocha's holders have not voted an operator budget.
@@ -44,6 +54,9 @@ and labour per operator. The working figures are on each card and are assumption
 tell us what the work really costs. If you run one of these jobs, that is the most useful thing
 you can tell us.
 
+One-off work is proposed at a fixed KAB amount for each piece, named in the same vote and paid
+when the work is accepted.
+
 Running a node before a budget passes builds the record a paid seat would need. It does not
 create a claim to back pay.
 
@@ -53,6 +66,8 @@ create a claim to back pay.
 | --- | --- |
 | `board.json` | The board as data: jobs, rungs, status and who is on which rung. The page and the app read it |
 | `jobs/*.md` | One page per job: what it is, the machine, the test, the steps |
+| `tasks/*.md` | One page per piece of one-off work |
+| `checker/tasks.ts` | The code that runs the checks and serves the board, copied from Birdbrain's box |
 | `.github/ISSUE_TEMPLATE/offer.yml` | The offer form |
 
 The board changes by pull request or by Birdbrain after an offer is accepted, so its history is

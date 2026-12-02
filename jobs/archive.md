@@ -5,6 +5,9 @@
 An archive node keeps every past state of the chain, so anyone can ask what an account held at any
 block since 2022. Explorers and anyone checking history need one. Birdbrain does not run one.
 
+No node we can reach holds Kabocha's first blocks yet. Finding them is its own piece of work:
+[find Kabocha's early blocks](../tasks/history.md). An archive node started today keeps everything from the day it starts.
+
 ## The machine
 
 - As a plain node, but run with `--state-pruning archive --blocks-pruning archive` on the Kabocha side

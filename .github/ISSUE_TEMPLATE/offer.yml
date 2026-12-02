@@ -1,5 +1,5 @@
 name: Offer to take a job
-description: Offer a plan for one of the jobs on the Kabocha board. A plan, not a price.
+description: Offer a plan for a job or a piece of one-off work on the Kabocha board. A plan, not a price.
 title: "Offer: <job> by <your name or handle>"
 labels: ["offer"]
 body:
@@ -16,6 +16,9 @@ body:
         - "Rung 2: run a public RPC endpoint"
         - "Rung 3: hold a collator seat"
         - "Run an archive node"
+        - "One-off: review the spec 100 code"
+        - "One-off: find Kabocha's early blocks"
+        - "One-off: build the missing checks"
     validations:
       required: true
   - type: input
@@ -29,7 +32,7 @@ body:
     id: machine
     attributes:
       label: The machine
-      description: CPU, memory, disk, hosting company and country. Your own hardware counts.
+      description: CPU, memory, disk, hosting company and country. Your own hardware counts. For one-off work, write "not needed" or say what you will use.
       placeholder: "4 vCPU, 8 GB, 160 GB NVMe, OVH, London"
     validations:
       required: true
@@ -37,21 +40,21 @@ body:
     id: keys
     attributes:
       label: How you keep keys
-      description: For a collator seat, where the account's wallet lives and how you back up the node's keystore. For other jobs, write "no key".
+      description: For a collator seat, where the account's wallet lives and how you back up the node's keystore. For other jobs and one-off work, write "no key".
     validations:
       required: true
   - type: textarea
     id: outages
     attributes:
       label: How you would notice an outage
-      description: Monitoring, alerts, who looks and how quickly.
+      description: Monitoring, alerts, who looks and how quickly. For one-off work, say when you expect to finish.
     validations:
       required: true
   - type: textarea
     id: record
     attributes:
       label: What you have run before
-      description: Polkadot, Kusama or other Substrate nodes, validators, RPCs. Links to anything we can check help most.
+      description: Polkadot, Kusama or other Substrate nodes, validators, RPCs, or for one-off work, reviews and code you have written. Links to anything we can check help most.
   - type: textarea
     id: checkable
     attributes:

@@ -7,10 +7,12 @@
     "genesis": "0xfeb426ca713f0f46c96465b8f039890370cf6bfd687c9076ea2843f58a6ae8a7",
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
+  "notice": "Referendum 13, the upgrade to spec 100, is open to KAB holders until block 8,460,000, around 8 December 2026. A proposal for an operator budget follows it.",
+  "notice_link": "https://birdbrain.wtf/networks/kabocha#ref-13",
   "pay": {
     "status": "not voted",
-    "summary": "Nothing on this board is paid yet. Proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and settled in KAB inside a monthly cap that holders vote. Collators first.",
+    "summary": "Nothing on this board is paid yet. Proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and settled in KAB inside a cap that holders vote. Collators first. One-off work gets a fixed KAB amount named in the same vote and paid on acceptance.",
     "back_pay": false
   },
   "needs": [
@@ -43,7 +45,7 @@
       "pass": "14 days, 95% of checks answered",
       "pay": null,
       "page": "jobs/node.md",
-      "issue": 1
+      "issue": 5
     },
     {
       "id": "rpc",
@@ -70,7 +72,7 @@
         "joins_budget": "after a quarter of clean collator payouts"
       },
       "page": "jobs/rpc.md",
-      "issue": 2
+      "issue": 6
     },
     {
       "id": "collator",
@@ -97,7 +99,7 @@
         "joins_budget": "first, once holders vote a budget"
       },
       "page": "jobs/collator.md",
-      "issue": 3
+      "issue": 7
     },
     {
       "id": "archive",
@@ -121,7 +123,42 @@
         "joins_budget": "after a quarter of clean collator payouts"
       },
       "page": "jobs/archive.md",
-      "issue": 4
+      "issue": 8
+    }
+  ],
+  "tasks": [
+    {
+      "id": "review",
+      "title": "Review the spec 100 code",
+      "status": "open",
+      "summary": "Read the upgrade holders are voting on in referendum 13 and publish what you find.",
+      "needs": "experience reading Substrate runtimes, Docker for the srtool rebuild",
+      "done": "a written review posted in public under a name people can check. Finding faults counts the same as finding none",
+      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "page": "tasks/review.md",
+      "issue": 9
+    },
+    {
+      "id": "history",
+      "title": "Find Kabocha's early blocks",
+      "status": "open",
+      "summary": "No node we can reach holds Kabocha's first blocks. If you ran a node before 2026, your old database may be the only copy.",
+      "needs": "an old Kabocha node database or a backup of one. Do not upgrade or resync it first",
+      "done": "a node anyone can reach serves block 1, and every block from there links to today's head",
+      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "page": "tasks/history.md",
+      "issue": 10
+    },
+    {
+      "id": "checks",
+      "title": "Build the missing checks",
+      "status": "open",
+      "summary": "Three checks promised on the job pages are not built: synced to head, blocks authored and archive answers.",
+      "needs": "TypeScript and a Substrate node's RPC. The checker's code is in this repository",
+      "done": "a pull request adds a check, shows it run against the live chain, and Birdbrain's box is running it. Each check can be taken on its own",
+      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "page": "tasks/checks.md",
+      "issue": 11
     }
   ],
   "operators": [

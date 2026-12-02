@@ -22,8 +22,8 @@ run one session key on two machines at once.
    the server.
 
 Open candidate registration is switched off on Kabocha, so seats are added by referendum only.
-The next runtime upgrade (spec 28 to 100) goes to holders from about late November and also sets
-the collator seats. How a new seat is added after it will be written here before that vote.
+The runtime upgrade to spec 100 is with holders now, in referendum 13. How a new seat is added
+after it is not settled yet. It will be written here before any seat goes to a vote.
 
 ## How we check it
 
