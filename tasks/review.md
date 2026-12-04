@@ -22,4 +22,4 @@ Your written review is posted in public, on this job's issue or linked from it, 
 
 ## Pay (proposed, not voted)
 
-A fixed KAB amount, named in the operator budget proposal that follows referendum 13 and paid when the review is accepted. Nothing is paid until holders vote that budget.
+A reward in KAB that opens at a floor and rises each week until someone takes the work, up to a ceiling. Both figures are named in the operator budget proposal that follows referendum 13. Once your offer is accepted the amount is fixed and held for you in Kabocha's treasury. It cannot be moved until someone outside Birdbrain has confirmed the review covers what was asked. Birdbrain wrote the code under review, so it does not judge the review, and what you conclude has no bearing on the amount. Nothing is paid until holders vote that budget. The full rule is in the [README](../README.md#pay).

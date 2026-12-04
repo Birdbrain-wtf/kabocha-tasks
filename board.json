@@ -7,13 +7,22 @@
     "genesis": "0xfeb426ca713f0f46c96465b8f039890370cf6bfd687c9076ea2843f58a6ae8a7",
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "notice": "Referendum 13, the upgrade to spec 100, is open to KAB holders until block 8,460,000, around 8 December 2026. A proposal for an operator budget follows it.",
   "notice_link": "https://birdbrain.wtf/networks/kabocha#ref-13",
   "pay": {
     "status": "not voted",
-    "summary": "Nothing on this board is paid yet. Proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and settled in KAB inside a cap that holders vote. Collators first. One-off work gets a fixed KAB amount named in the same vote and paid on acceptance.",
-    "back_pay": false
+    "summary": "Nothing on this board is paid yet. Proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and settled in KAB inside a cap that holders vote. Collators first. One-off work gets a reward in KAB that rises each week until someone takes it, then is held in the treasury until the work is reviewed.",
+    "back_pay": false,
+    "one_off": {
+      "status": "proposed, not voted",
+      "opens": null,
+      "weeks": 8,
+      "rule": "Each piece opens at a floor and rises in equal weekly steps to a ceiling over eight weeks. Both figures are named in the operator budget proposal, and the clock starts the day holders vote that budget. When an offer is accepted the reward stops rising and is held for that person.",
+      "held": "Held KAB stays in Kabocha's treasury. It cannot be moved or used to vote until the work has been reviewed and holders have approved the payment.",
+      "review": "The reviewer is never the person who did the work, nor the author of anything the work examines. The reviewer's name and reasons are published. A review checks that the work was done as described and never what it concludes, and the person who did the work can contest it in public.",
+      "lapse": "A hold lapses if the work is not delivered by the date in the accepted plan. The piece reopens at the level it had reached and the KAB stays in the treasury."
+    }
   },
   "needs": [
     {
@@ -134,9 +143,14 @@
       "summary": "Read the upgrade holders are voting on in referendum 13 and publish what you find.",
       "needs": "experience reading Substrate runtimes, Docker for the srtool rebuild",
       "done": "a written review posted in public under a name people can check. Finding faults counts the same as finding none",
-      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
       "page": "tasks/review.md",
-      "issue": 9
+      "issue": 9,
+      "reward": {
+        "floor": null,
+        "ceiling": null,
+        "taken": null
+      }
     },
     {
       "id": "history",
@@ -145,9 +159,14 @@
       "summary": "Blocks 1 to 4,956,551 (June 2022 to November 2024) have been found on an old node, and a copy is on its way. Blocks 4,956,552 to 8,330,557 (November 2024 to May 2026) are still missing. If you ran a node in that time, your old database may be the only copy.",
       "needs": "an old Kabocha node database or a backup of one that covers any block from 4,956,552 to 8,330,557. Do not upgrade or resync it first",
       "done": "a node anyone can reach serves block 1, and every block from there links to today's head",
-      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
       "page": "tasks/history.md",
-      "issue": 10
+      "issue": 10,
+      "reward": {
+        "floor": null,
+        "ceiling": null,
+        "taken": null
+      }
     },
     {
       "id": "checks",
@@ -156,9 +175,14 @@
       "summary": "Three checks promised on the job pages are not built: synced to head, blocks authored and archive answers.",
       "needs": "TypeScript and a Substrate node's RPC. The checker's code is in this repository",
       "done": "a pull request adds a check, shows it run against the live chain, and Birdbrain's box is running it. Each check can be taken on its own",
-      "pay": "a fixed KAB amount, named in the operator budget proposal and paid on acceptance",
+      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
       "page": "tasks/checks.md",
-      "issue": 11
+      "issue": 11,
+      "reward": {
+        "floor": null,
+        "ceiling": null,
+        "taken": null
+      }
     }
   ],
   "operators": [

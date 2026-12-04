@@ -23,4 +23,4 @@ A node anyone can reach serves block 1, and every block from there links to toda
 
 ## Pay (proposed, not voted)
 
-A fixed KAB amount, named in the operator budget proposal that follows referendum 13 and paid when the history is being served. Nothing is paid until holders vote that budget.
+A reward in KAB that opens at a floor and rises each week until someone takes the work, up to a ceiling. Both figures are named in the operator budget proposal that follows referendum 13. Once your offer is accepted the amount is fixed and held for you in Kabocha's treasury. It cannot be moved until the history has been checked and is being served. Nothing is paid until holders vote that budget. The full rule is in the [README](../README.md#pay).

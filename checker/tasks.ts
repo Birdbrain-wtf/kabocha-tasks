@@ -135,6 +135,21 @@ function records() {
   return by;
 }
 
+/**
+ * One-off work, as proposed: a reward that opens at a floor and rises in equal weekly steps to a
+ * ceiling, then stops the moment someone takes the work. Nothing is worked out until the board
+ * carries a start date and both figures, which it will not until holders vote a budget.
+ */
+export function rewardNow(reward: any, rule: any, now = Date.now()): number | null {
+  if (!reward || reward.floor == null || reward.ceiling == null) return null;
+  if (reward.taken?.amount != null) return reward.taken.amount;
+  const opens = Date.parse(reward.opens || rule?.opens || "");
+  if (!Number.isFinite(opens) || now < opens) return null;
+  const weeks = rule?.weeks || 8;
+  const steps = Math.min(weeks, Math.floor((now - opens) / (7 * 86_400_000)));
+  return Math.round(reward.floor + ((reward.ceiling - reward.floor) * steps) / weeks);
+}
+
 export async function payload() {
   await Promise.all([refreshBoard(), refreshIssues()]);
   const rec = records();
@@ -145,7 +160,10 @@ export async function payload() {
   return {
     repo: `https://github.com/${REPO}`,
     read: new Date().toISOString(),
-    board: board ? { ...board, operators } : null,
+    board: board ? {
+      ...board, operators,
+      tasks: (board.tasks || []).map((t: any) => (t.reward ? { ...t, reward: { ...t.reward, now: rewardNow(t.reward, board.pay?.one_off) } } : t)),
+    } : null,
     offers, jobIssues,
     errors: { board: boardErr, issues: issuesErr },
     checks: { every_minutes: EVERY / 60_000, window_days: 30, note: "p2p: the operator's p2p port answers. rpc: genesis is Kabocha's and head within ten blocks of Birdbrain's endpoint." },

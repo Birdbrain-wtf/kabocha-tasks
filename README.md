@@ -54,8 +54,28 @@ and labour per operator. The working figures are on each card and are assumption
 tell us what the work really costs. If you run one of these jobs, that is the most useful thing
 you can tell us.
 
-One-off work is proposed at a fixed KAB amount for each piece, named in the same vote and paid
-when the work is accepted.
+One-off work is proposed differently, because nobody yet knows what a fair price for it is.
+
+- **The reward rises until someone takes the work.** Each piece opens at a floor and rises in
+  equal weekly steps to a ceiling over eight weeks. Both figures are named in the same vote, and
+  the clock starts the day the budget passes.
+- **Taking the work fixes the amount.** When an offer is accepted the reward stops rising and is
+  held for that person.
+- **Held KAB cannot be moved.** It stays in Kabocha's treasury, and it carries no vote, until the
+  work has been reviewed and holders have approved the payment.
+- **The reviewer is someone else.** Never the person who did the work, nor the author of anything
+  the work examines. The reviewer's name and reasons are published.
+- **A review checks the work, not its conclusion.** A review of code that finds faults earns the
+  same as one that finds none. The person who did the work can contest a review in public.
+- **A hold lapses.** If the work is not delivered by the date in the accepted plan, the piece
+  reopens at the level it had reached and the KAB stays in the treasury.
+
+The monthly jobs already work this way without a hold: they are paid in arrears, and the outside
+check is the review.
+
+These rules follow Birdbrain's working paper, [A Creative Conspiracy](https://birdbrain.wtf/paper):
+work counts only once someone else has signed it off, paid research is never priced by what it
+concludes, and the network that provides the money can always recover what is unspent.
 
 Running a node before a budget passes builds the record a paid seat would need. It does not
 create a claim to back pay.

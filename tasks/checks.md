@@ -20,4 +20,4 @@ A pull request to this repository adds a check, with a run against the live chai
 
 ## Pay (proposed, not voted)
 
-A fixed KAB amount for each check, named in the operator budget proposal that follows referendum 13 and paid when the check is running. Nothing is paid until holders vote that budget.
+A reward in KAB that opens at a floor and rises each week until someone takes the work, up to a ceiling. Both figures are named in the operator budget proposal that follows referendum 13. Once your offer is accepted the amount is fixed and held for you in Kabocha's treasury. It cannot be moved until the check has been reviewed and is running. Each check carries its own reward. Nothing is paid until holders vote that budget. The full rule is in the [README](../README.md#pay).
