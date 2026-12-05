@@ -7,7 +7,7 @@
     "genesis": "0xfeb426ca713f0f46c96465b8f039890370cf6bfd687c9076ea2843f58a6ae8a7",
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "notice": "Referendum 13, the upgrade to spec 100, is open to KAB holders until block 8,460,000, around 8 December 2026. A proposal for an operator budget follows it.",
   "notice_link": "https://birdbrain.wtf/networks/kabocha#ref-13",
   "pay": {
@@ -178,6 +178,22 @@
       "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
       "page": "tasks/checks.md",
       "issue": 11,
+      "reward": {
+        "floor": null,
+        "ceiling": null,
+        "taken": null
+      }
+    },
+    {
+      "id": "testnet",
+      "title": "Run a Kabocha test network",
+      "status": "open",
+      "summary": "Kabocha has no public test network. Turn the private relay test into one that stays up, started from a copy of the live chain, so anyone can try a runtime or a tool without real KAB.",
+      "needs": "experience running a Substrate parachain and its relay chain, and a machine that can stay up (yours or Birdbrain's)",
+      "done": "a public endpoint answers for 14 days, scripts to refresh the network and try a runtime are merged, and someone else has used them",
+      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
+      "page": "tasks/testnet.md",
+      "issue": 12,
       "reward": {
         "floor": null,
         "ceiling": null,

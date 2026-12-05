@@ -60,6 +60,7 @@ function jobOf(i: any): string | null {
   if (s.includes("review the spec")) return "review";
   if (s.includes("early blocks")) return "history";
   if (s.includes("missing checks")) return "checks";
+  if (s.includes("test network")) return "testnet";
   if (s.includes("collator")) return "collator";
   if (s.includes("rpc")) return "rpc";
   if (s.includes("archive")) return "archive";

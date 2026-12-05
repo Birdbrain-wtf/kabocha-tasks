@@ -19,6 +19,7 @@ body:
         - "One-off: review the spec 100 code"
         - "One-off: find Kabocha's early blocks"
         - "One-off: build the missing checks"
+        - "One-off: run a Kabocha test network"
     validations:
       required: true
   - type: input
