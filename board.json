@@ -7,8 +7,8 @@
     "genesis": "0xfeb426ca713f0f46c96465b8f039890370cf6bfd687c9076ea2843f58a6ae8a7",
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
-  "updated": "2026-12-05",
-  "notice": "Referendum 13, the upgrade to spec 100, is open to KAB holders until block 8,460,000, around 8 December 2026. A proposal for an operator budget follows it.",
+  "updated": "2026-12-08",
+  "notice": "Holders approved the upgrade to spec 100 in referendum 13 on 8 December 2026, with no votes against. It takes effect at block 8,467,200, around 9 December. A proposal for an operator budget follows it.",
   "notice_link": "https://birdbrain.wtf/networks/kabocha#ref-13",
   "pay": {
     "status": "not voted",
@@ -140,7 +140,7 @@
       "id": "review",
       "title": "Review the spec 100 code",
       "status": "open",
-      "summary": "Read the upgrade holders are voting on in referendum 13 and publish what you find.",
+      "summary": "Read the upgrade holders approved in referendum 13 and publish what you find.",
       "needs": "experience reading Substrate runtimes, Docker for the srtool rebuild",
       "done": "a written review posted in public under a name people can check. Finding faults counts the same as finding none",
       "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",

@@ -2,7 +2,7 @@
 
 **One-off work. Open to anyone who can read a Substrate runtime. Pay proposed, not voted.**
 
-Spec 100 is Kabocha's first upgrade since 2022. KAB holders are voting on it in referendum 13. Birdbrain wrote the upgrade and has tested it, and a machine review has been through it. Nobody outside Birdbrain has yet published a review. Holders deserve one.
+Spec 100 is Kabocha's first upgrade since 2022. KAB holders approved it in referendum 13 on 8 December 2026. Birdbrain wrote the upgrade and has tested it, and a machine review has been through it. Nobody outside Birdbrain has yet published a review. Holders deserve one.
 
 ## What to read
 
