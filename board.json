@@ -8,8 +8,8 @@
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
   "updated": "2026-12-08",
-  "notice": "Holders approved the upgrade to spec 100 in referendum 13 on 8 December 2026, with no votes against. It takes effect at block 8,467,200, around 9 December. A proposal for an operator budget follows it.",
-  "notice_link": "https://birdbrain.wtf/networks/kabocha#ref-13",
+  "notice": "Spec 100 has been Kabocha's runtime since block 8,467,502 on 9 December 2026. Holders approved it in referendum 13 with no votes against.",
+  "notice_link": "https://birdbrain.wtf/networks/kabocha#updates",
   "pay": {
     "status": "not voted",
     "summary": "Nothing on this board is paid yet. Proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and settled in KAB inside a cap that holders vote. Collators first. One-off work gets a reward in KAB that rises each week until someone takes it, then is held in the treasury until the work is reviewed.",
