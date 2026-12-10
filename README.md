@@ -6,8 +6,8 @@ The jobs Kabocha needs done, and how to pick one up. Shown live at
 Kabocha is parachain 2113 on Kusama. Kusama's validators secure it, so it needs no validators of
 its own. What it lacks is independent infrastructure. Today Birdbrain runs its only collator and
 both of Birdbrain's servers sit with one hosting company. A healthy parachain has at least three
-collators run by different people on different machines, two independent public RPC endpoints
-and an archive node. Each of those is a job on this board.
+collators run by different people on different machines and two independent public RPC endpoints.
+Each of those is a job on this board.
 
 ## How it works
 
@@ -26,7 +26,6 @@ and an archive node. Each of those is a job on this board.
 | 1 | [Run a plain node](jobs/node.md) for 14 days | No | No | Seen synced from our side |
 | 2 | [Run a public RPC endpoint](jobs/rpc.md) | No | No | Uptime from outside probes |
 | 3 | [Hold a collator seat](jobs/collator.md) | A session key, made on your server | Yes, a holders' referendum | Blocks authored each session, read on chain |
-| - | [Run an archive node](jobs/archive.md) (after rung 1) | No | No | Random historical queries answered |
 
 A collator cannot move anyone's funds. The worst a bad one can do is miss or censor its own
 slots, and removing it takes another referendum. That is why the plain node comes first: two weeks
@@ -40,7 +39,6 @@ Some work is done once. It has no rung. Each piece says what counts as done.
 | Work | Done when |
 | --- | --- |
 | [Review the spec 100 code](tasks/review.md) | A written review is posted in public |
-| [Find Kabocha's early blocks](tasks/history.md) | A public node serves block 1 |
 | [Build the missing checks](tasks/checks.md) | A check is merged and running on Birdbrain's box |
 
 ## Pay
@@ -48,8 +46,7 @@ Some work is done once. It has no rung. Each piece says what counts as done.
 Nothing on this board is paid yet. Kabocha's holders have not voted an operator budget.
 
 What is being proposed: each job paid per measured job, monthly in arrears, budgeted in pounds and
-settled in KAB, inside a monthly cap that holders vote. Collators first. RPC endpoints and the
-archive node join the budget after a quarter of clean collator payouts. Hardware is paid per job
+settled in KAB, inside a monthly cap that holders vote. Collators first. RPC endpoints join the budget after a quarter of clean collator payouts. Hardware is paid per job
 and labour per operator. The working figures are on each card and are assumptions until operators
 tell us what the work really costs. If you run one of these jobs, that is the most useful thing
 you can tell us.

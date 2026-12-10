@@ -2,17 +2,16 @@
 
 **One-off work. Open to anyone who writes TypeScript and knows a Substrate node's RPC. Pay proposed, not voted.**
 
-Every job on this board is meant to be measured from outside. Two checks run today: a node's p2p port answers, and an RPC endpoint reports Kabocha's genesis and a head within ten blocks of ours. Three more are promised on the job pages and not built.
+Every job on this board is meant to be measured from outside. Two checks run today: a node's p2p port answers, and an RPC endpoint reports Kabocha's genesis and a head within ten blocks of ours. Two more are promised on the job pages and not built.
 
 The checker's code is in [`checker/tasks.ts`](../checker/tasks.ts). It runs on Birdbrain's box every ten minutes, holds no keys and writes one line per check.
 
-## The three checks
+## The two checks
 
 | Check | For | What it must show |
 | --- | --- | --- |
 | Synced to head | [Rung 1](../jobs/node.md) | An operator's node, named by its peer ID, is connected and within ten blocks of the head. Our nodes run with safe RPC methods only, so the peer list has to come from somewhere other than a public call |
 | Blocks authored | [Rung 3](../jobs/collator.md) | For each session, the blocks an account authored against the slots it was due, read on chain |
-| Archive answers | [Archive node](../jobs/archive.md) | An account's balance at a random old block matches a second reading, every hour |
 
 ## Done when
 

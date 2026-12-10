@@ -7,7 +7,7 @@
     "genesis": "0xfeb426ca713f0f46c96465b8f039890370cf6bfd687c9076ea2843f58a6ae8a7",
     "rpc": "wss://kabocha-rpc.birdbrain.wtf"
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "notice": "Spec 100 has been Kabocha's runtime since block 8,467,502 on 9 December 2026. Holders approved it in referendum 13 with no votes against.",
   "notice_link": "https://birdbrain.wtf/networks/kabocha#updates",
   "pay": {
@@ -34,10 +34,6 @@
       "job": "rpc",
       "want": 3,
       "note": "Birdbrain's endpoint plus at least two independent ones"
-    },
-    {
-      "job": "archive",
-      "want": 1
     }
   ],
   "jobs": [
@@ -109,30 +105,6 @@
       },
       "page": "jobs/collator.md",
       "issue": 7
-    },
-    {
-      "id": "archive",
-      "rung": null,
-      "title": "Run an archive node",
-      "status": "open",
-      "after": "node",
-      "summary": "Keep every past state of the chain so anyone can check history back to 2022.",
-      "needs_key": false,
-      "needs_vote": false,
-      "machine": "a plain node in archive mode, growing disk, a public RPC in front",
-      "test": "an account's balance at a random old block, compared with our own reading, every hour (not running yet)",
-      "pass": "share answered correctly",
-      "pay": {
-        "hardware_gbp_month": null,
-        "labour_gbp_month_per_operator": [
-          100,
-          250
-        ],
-        "basis": "hardware not priced yet",
-        "joins_budget": "after a quarter of clean collator payouts"
-      },
-      "page": "jobs/archive.md",
-      "issue": 8
     }
   ],
   "tasks": [
@@ -153,26 +125,10 @@
       }
     },
     {
-      "id": "history",
-      "title": "Find Kabocha's early blocks",
-      "status": "open",
-      "summary": "Blocks 1 to 4,956,551 (June 2022 to November 2024) have been found on an old node, and a copy is on its way. Blocks 4,956,552 to 8,330,557 (November 2024 to May 2026) are still missing. If you ran a node in that time, your old database may be the only copy.",
-      "needs": "an old Kabocha node database or a backup of one that covers any block from 4,956,552 to 8,330,557. Do not upgrade or resync it first",
-      "done": "a node anyone can reach serves block 1, and every block from there links to today's head",
-      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
-      "page": "tasks/history.md",
-      "issue": 10,
-      "reward": {
-        "floor": null,
-        "ceiling": null,
-        "taken": null
-      }
-    },
-    {
       "id": "checks",
       "title": "Build the missing checks",
       "status": "open",
-      "summary": "Three checks promised on the job pages are not built: synced to head, blocks authored and archive answers.",
+      "summary": "Two checks promised on the job pages are not built: synced to head and blocks authored.",
       "needs": "TypeScript and a Substrate node's RPC. The checker's code is in this repository",
       "done": "a pull request adds a check, shows it run against the live chain, and Birdbrain's box is running it. Each check can be taken on its own",
       "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",

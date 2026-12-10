@@ -15,9 +15,7 @@ body:
         - "Rung 1: run a plain node for 14 days"
         - "Rung 2: run a public RPC endpoint"
         - "Rung 3: hold a collator seat"
-        - "Run an archive node"
         - "One-off: review the spec 100 code"
-        - "One-off: find Kabocha's early blocks"
         - "One-off: build the missing checks"
         - "One-off: run a Kabocha test network"
     validations:
@@ -60,7 +58,7 @@ body:
     id: checkable
     attributes:
       label: What we can check from outside
-      description: "Rung 1: the node's peer ID and its public address and p2p port (for example 203.0.113.7:30333). RPC or archive: the wss:// address. Collator: your Kabocha account address (starts with 3). Add these once the node is running if you have not started yet."
+      description: "Rung 1: the node's peer ID and its public address and p2p port (for example 203.0.113.7:30333). RPC: the wss:// address. Collator: your Kabocha account address (starts with 3). Add these once the node is running if you have not started yet."
   - type: checkboxes
     id: understood
     attributes:
