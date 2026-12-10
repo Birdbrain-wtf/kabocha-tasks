@@ -109,22 +109,6 @@
   ],
   "tasks": [
     {
-      "id": "review",
-      "title": "Review the spec 100 code",
-      "status": "open",
-      "summary": "Read the upgrade holders approved in referendum 13 and publish what you find.",
-      "needs": "experience reading Substrate runtimes, Docker for the srtool rebuild",
-      "done": "a written review posted in public under a name people can check. Finding faults counts the same as finding none",
-      "pay": "a reward in KAB that rises each week from a floor to a ceiling, both named in the operator budget proposal, and is held until the work is reviewed",
-      "page": "tasks/review.md",
-      "issue": 9,
-      "reward": {
-        "floor": null,
-        "ceiling": null,
-        "taken": null
-      }
-    },
-    {
       "id": "checks",
       "title": "Build the missing checks",
       "status": "open",

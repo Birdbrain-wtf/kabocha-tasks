@@ -15,7 +15,6 @@ body:
         - "Rung 1: run a plain node for 14 days"
         - "Rung 2: run a public RPC endpoint"
         - "Rung 3: hold a collator seat"
-        - "One-off: review the spec 100 code"
         - "One-off: build the missing checks"
         - "One-off: run a Kabocha test network"
     validations:

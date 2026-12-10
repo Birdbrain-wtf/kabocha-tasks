@@ -38,7 +38,6 @@ Some work is done once. It has no rung. Each piece says what counts as done.
 
 | Work | Done when |
 | --- | --- |
-| [Review the spec 100 code](tasks/review.md) | A written review is posted in public |
 | [Build the missing checks](tasks/checks.md) | A check is merged and running on Birdbrain's box |
 
 ## Pay
